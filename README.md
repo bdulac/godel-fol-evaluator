@@ -1,4 +1,4 @@
-#Gödel-FOL evaluator
+# Gödel-FOL evaluator
 Extending the Tweety Project First-Order-Logic evaluator with a Gödel min / max algebra.
 A single interface :
 > public interface TruthAlgebra<T> extends Comparator<T> {
